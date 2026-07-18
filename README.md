@@ -1,0 +1,20 @@
+# Echoes of Asterion
+
+A low-poly, single-scene Unity horror prototype designed for older laptops. The player is in zero gravity, beginning in the sample laboratory and moving through ten escalating shuttle sectors to command and the escape pod.
+
+## Open and play
+
+1. Open this folder in **Unity Hub** using **Unity 6.5 (6000.5.4f1)**.
+2. Open `Assets/Scenes/Main.unity` and press Play.
+3. Use mouse to look, **WASD** to thrust, **Space/Ctrl** to move vertically, **F** for the suit light, and **E** to operate a console.
+
+## Gameplay rules
+
+- Each sector has two blue objective consoles. Complete both to advance.
+- The child alien follows and periodically numbs you for 45 seconds; it does not kill.
+- From level 3 onward, the father patrols. It can only track you while your flashlight is on. If it reaches you, the level restarts.
+- Main power is restored after the final two tasks. The prototype currently uses one procedural scene to keep memory use and draw calls low.
+
+## Production next steps
+
+Replace primitive meshes with modular shuttle pieces, add baked lightmaps and occlusion culling, then use ScriptableObjects for objective variants, audio cues, evidence pickups, and scripted jump-scares. The system deliberately contains no expensive post-processing, realtime GI, or high-poly models.

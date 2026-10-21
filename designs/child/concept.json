@@ -1,0 +1,113 @@
+{
+  "entity_name": "Alien_Creature_QuadArm_BulbousHead",
+  "overall_proportions": {
+    "estimated_height_meters": 1.2,
+    "body_build": "Lean, sinewy, slight torso with oversized head",
+    "stance": "Digitigrade bipedal",
+    "symmetry": "Bilateral"
+  },
+  "head": {
+    "cranium": {
+      "shape": "Oversized, bulbous, elongated posteriorly",
+      "surface_texture": "Smooth but highly textured with raised brain-like convolutions, ridges, and vascular patterns",
+      "spines_hair": {
+        "type": "None",
+        "coverage": "None",
+        "density": "None"
+      }
+    },
+    "facial_features": {
+      "eyes": {
+        "count": 2,
+        "type": "Large, almond-shaped, slightly protruding",
+        "placement": "Anterolateral, wide-set with a slight downward slant",
+        "eyelids": "Seamlessly integrated recessed orbital sockets forming a subtle brow ridge",
+        "pupil_iris": "None visible, glowing pale blue gradient with soft specular reflection"
+      },
+      "nose": {
+        "structure": "Flush with face, minimal bridge, two small circular/vertical slit nostrils",
+        "placement": "Mid-face, positioned low between the eyes"
+      },
+      "mouth": {
+        "structure": "Small, tight horizontal slit",
+        "lips": "Thin, smooth, neutral to slight frown expression"
+      }
+    }
+  },
+  "torso": {
+    "chest": {
+      "pectoral_muscles": "Highly defined, sinewy dual pectoral plates",
+      "surface_detail": "Pronounced vascularity and wrinkled, leathery skin folds bridging the sternum"
+    },
+    "abdomen": {
+      "muscle_group": "Clearly segmented, sinewy abdominal muscles (6-to-8 pack structure)",
+      "waist": "Narrow, tapered significantly to a small pelvic girdle"
+    },
+    "back_and_spine": {
+      "dorsal_ridge": "Prominent central spinal column with deeply pronounced, raised nodular vertebrae extending from the base of the skull to the sacrum",
+      "dorsal_spines": "None",
+      "latissimus_dorsi": "Defined but lean, stretching tightly over the ribcage"
+    }
+  },
+  "primary_arms": {
+    "count": 2,
+    "attachment": "Standard shoulder girdle (glenohumeral joint)",
+    "proportions": "Elongated, slender but highly defined musculature, reaching down past the pelvis",
+    "musculature": "Striated deltoids, lean biceps/triceps, highly pronounced bulbous elbow joints",
+    "surface": "Deeply veined, wrinkled wet-look texture along the forearms",
+    "hands": {
+      "digit_count": 4,
+      "digit_type": "Long, slender, hyper-articulated fingers with prominent spherical knuckles",
+      "claws": "Curved, sharp dark talons on each tip"
+    }
+  },
+  "secondary_arms": {
+    "count": 2,
+    "attachment": "Mid-torso / lateral thoracic ribcage, characterized by a distinct dark, thick chitinous-looking ring or socket at the base",
+    "proportions": "Slightly shorter and thinner than primary arms",
+    "musculature": "Lean, heavily veined with bulbous joint nodes",
+    "hands": {
+      "digit_count": 4,
+      "digit_type": "Long, slender, hyper-articulated digits",
+      "claws": "Fine, sharp dark talons"
+    }
+  },
+  "legs": {
+    "structure": "Digitigrade bipedal (raised ankle joint, elongated metatarsals)",
+    "thighs": "Lean, highly defined quadriceps with deep muscular striations",
+    "calves": "Sinewy, prominent Achilles tendons, exceptionally large and bulbous knee and ankle joint nodes",
+    "surface": "Wrinkled, vascular banding wrapping around the shin",
+    "feet": {
+      "structure": "Splayed tetradactyl bird-like foot",
+      "toes": "3 large forward-facing clawed toes, 1 smaller rear dewclaw/spur positioned high on the heel",
+      "claws": "Heavy, sharp dark ground-contact talons"
+    }
+  },
+  "tail": {
+    "origin": "None",
+    "length": "None",
+    "taper": "None",
+    "features": "None"
+  },
+  "materials_and_texturing": {
+    "primary_skin": {
+      "base_color_hex": "#3A5C5F",
+      "subsurface_color_hex": "#253F41",
+      "subsurface_weight": 0.25,
+      "roughness": 0.35,
+      "specular": 0.85,
+      "bump_normal": "High-frequency intricate veining, distinct brain-like convolutions on the head, fine leathery micro-wrinkles across the limbs and torso"
+    },
+    "eyes": {
+      "base_color_hex": "#76A9B5",
+      "roughness": 0.05,
+      "specular": 0.95,
+      "emission_strength": 0.3
+    },
+    "claws_and_sockets": {
+      "base_color_hex": "#2E2724",
+      "roughness": 0.45,
+      "specular": 0.55
+    }
+  }
+}

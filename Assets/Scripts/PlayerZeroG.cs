@@ -37,5 +37,6 @@ namespace EchoesOfAsterion
         public void Numb(float seconds) => numbUntil = Mathf.Max(numbUntil, Time.time + seconds);
         public bool IsNumb => Time.time < numbUntil;
         public float NumbRemaining => Mathf.Max(0, numbUntil - Time.time);
+        public float MovementIntensity => Mathf.Clamp01(velocity.magnitude / thrust);
     }
 }

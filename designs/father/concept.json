@@ -1,0 +1,114 @@
+{
+  "entity_name": "Alien_Creature_QuadArm_Digitigrade",
+  "overall_proportions": {
+    "estimated_height_meters": 2.44,
+    "body_build": "Mesomorphic, highly muscular, elongated limbs",
+    "stance": "Digitigrade bipedal",
+    "symmetry": "Bilateral"
+  },
+  "head": {
+    "cranium": {
+      "shape": "Elongated almond-oval",
+      "surface_texture": "Wrinkled, fibrous organic hide with fine skin folds",
+      "spines_hair": {
+        "type": "Root-like / branch-like tendrils and rigid bristles",
+        "coverage": "Top of cranium, occipital region, extending down cheekbones and jaw line forming a mane-beard structure",
+        "density": "High",
+        "color": "#362B24"
+      }
+    },
+    "facial_features": {
+      "eyes": {
+        "count": 2,
+        "type": "Large, almond-shaped, smooth black glossy domes",
+        "placement": "Anterolateral",
+        "eyelids": "Seamlessly integrated recessed orbital sockets",
+        "pupil_iris": "None visible, uniform dark specular finish"
+      },
+      "nose": {
+        "structure": "Flat, vestigial bridge with dual slit nostrils",
+        "placement": "Mid-face below eyes"
+      },
+      "mouth": {
+        "structure": "Tight downturned slit mouth with subtle beak-like jaw contour",
+        "lips": "Thin, skin-covered margin"
+      }
+    }
+  },
+  "torso": {
+    "chest": {
+      "pectoral_muscles": "Broad, heavy, highly defined dual pectoral plates",
+      "surface_detail": "Concentric muscle fiber striations and pebbled scale pattern"
+    },
+    "abdomen": {
+      "muscle_group": "Pronounced 8-pack abdominal segmentation",
+      "waist": "Narrowed, tapered waist meeting broad pelvic structure"
+    },
+    "back_and_spine": {
+      "dorsal_ridge": "Prominent central spinal column with raised segmented vertebrae",
+      "dorsal_spines": "Continuous row of fine spiky hair bristles along the entire spine extending from nape to tail tip",
+      "latissimus_dorsi": "Broad, fan-shaped muscle definition extending to waist"
+    }
+  },
+  "primary_arms": {
+    "count": 2,
+    "attachment": "Standard shoulder girdle (glenohumeral joint)",
+    "proportions": "Elongated, reaching down below knee level",
+    "musculature": "Heavy deltoids, long biceps/triceps, thick vascular forearms",
+    "surface": "Coarse hair bristles along outer lateral edge, pebbled hide texture",
+    "hands": {
+      "digit_count": 5,
+      "digit_type": "Long, thick, hyper-articulated fingers with prominent knuckles",
+      "claws": "Thick, curved, sharp recurved talons on each tip"
+    }
+  },
+  "secondary_arms": {
+    "count": 2,
+    "attachment": "Mid-torso / lateral thoracic ribcage",
+    "proportions": "Thin, vestigial, skeletal / arthropod-like segment structure",
+    "musculature": "Minimal, exposed joint nodes and slender bone-like struts",
+    "hands": {
+      "digit_count": 4,
+      "digit_type": "Slender, needle-like grasping digits",
+      "claws": "Fine, sharp tips"
+    }
+  },
+  "legs": {
+    "structure": "Digitigrade (raised ankle joint, elongated metatarsal section)",
+    "thighs": "Thick, heavy muscular quadriceps and hamstrings",
+    "calves": "Lean, tendon-heavy lower leg with bulbous knee and ankle joint nodes",
+    "surface": "Sparse hair bristles along shin and tendon ridges",
+    "feet": {
+      "structure": "Splayed bird/reptile-like foot pad",
+      "toes": "3 large forward-facing clawed toes, 1 small rear dewclaw/spur",
+      "claws": "Heavy, blunt ground-contact talons"
+    }
+  },
+  "tail": {
+    "origin": "Sacral base",
+    "length": "Extends near ground level (~1.2 meters)",
+    "taper": "Gradual, ending in a flexible fine tip",
+    "features": "Segmented ventral and dorsal plates, densely lined with spiky bristles along upper crest"
+  },
+  "materials_and_texturing": {
+    "primary_skin": {
+      "base_color_hex": "#4A3B32",
+      "subsurface_color_hex": "#6E4537",
+      "subsurface_weight": 0.15,
+      "roughness": 0.45,
+      "specular": 0.5,
+      "bump_normal": "High-frequency directional skin folds, scales, and muscle striations"
+    },
+    "eyes": {
+      "base_color_hex": "#050505",
+      "roughness": 0.05,
+      "specular": 0.95,
+      "clearcoat": 1.0
+    },
+    "claws_and_spines": {
+      "base_color_hex": "#2B221C",
+      "roughness": 0.35,
+      "specular": 0.4
+    }
+  }
+}

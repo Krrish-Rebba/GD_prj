@@ -1,0 +1,114 @@
+{
+  "entity_name": "SciFi_Tactical_Astronaut_Suit",
+  "overall_proportions": {
+    "estimated_height_meters": 1.85,
+    "body_build": "Humanoid bipedal, adult mesomorphic build, bulk added by heavy padded suit and rigid armor plating",
+    "stance": "Neutral standing / tactical ready",
+    "symmetry": "Largely bilateral, with asymmetrical details (left forearm computer, chest rig asymmetric lights)"
+  },
+  "head": {
+    "helmet": {
+      "shape": "Spherical dome with extended mechanical jaw/neck collar",
+      "visor": {
+        "type": "Large, bulbous full-face shield",
+        "surface": "Opaque, highly reflective, seamless curve",
+        "color": "Gloss black"
+      },
+      "shell": {
+        "primary_color": "Light grey / off-white",
+        "details": "Dark grey panel lining, circular mechanical hinge nodes at the ears, rigid chin guard",
+        "neck_joint": "Dark grey corrugated rubber/synthetic gasket sealing into the torso collar"
+      }
+    }
+  },
+  "torso": {
+    "under_suit": {
+      "material_appearance": "Heavy-duty padded fabric, canvas or kevlar-like texture, with natural fabric folds and wrinkling at the joints",
+      "color": "Light grey / off-white with dirt and weathering accumulation in crevices"
+    },
+    "chest_harness": {
+      "structure": "Heavy black/dark grey nylon webbing forming a multi-point 'H' or 'X' configuration across the chest and shoulders",
+      "chest_module": {
+        "type": "Rigid rectangular technology block mounted centrally on the chest",
+        "housing_color": "Light grey with dark metal edge brackets",
+        "emissive_elements": "Left square node emits a warm orange glow; right square node emits a cool cyan/blue glow"
+      }
+    },
+    "back_life_support": {
+      "structure": "Large, rigid, modular rectangular backpack",
+      "components": [
+        "Central vertical housing (light grey) with a yellow hazard triangle decal near the top",
+        "Flanking cylindrical or rectangular battery/filter nodes (dark grey)",
+        "Orange painted industrial warning accents/latches",
+        "Dual corrugated life-support hoses connecting from the top of the pack over the shoulders to the helmet collar"
+      ]
+    },
+    "waist": {
+      "belt": "Thick tactical belt with heavy metallic buckle and multiple small rectangular utility pouches distributed around the hips"
+    }
+  },
+  "arms": {
+    "shoulders": {
+      "pauldrons": "Rigid dark grey/black curved armor plates covering the deltoids. The left pauldron features a subtle stencil logo (shield or skull-like insignia)"
+    },
+    "elbows": {
+      "pads": "Articulated dark grey rigid cup protectors strapped over the suit fabric"
+    },
+    "forearms": {
+      "left_arm_special": "Features a prominent wrist-mounted tactical computer/display block with a glowing cyan interface screen",
+      "right_arm_special": "Standard suit fabric with heavy cuff seal"
+    },
+    "hands": {
+      "gloves": "Heavy, articulated tactical gloves, dark grey/black, featuring hardened knuckle and metacarpal plating, textured grip palms"
+    }
+  },
+  "legs": {
+    "upper_legs": {
+      "harness": "Nylon drop-leg straps extending from the waist belt",
+      "thigh_rigs": "Rigid vertical rectangular pouches/holsters strapped to the outer lateral side of both thighs (dark grey/black)"
+    },
+    "knees": {
+      "pads": "Heavy dark grey rigid armor cups, secured by dual horizontal black straps spanning the back of the knee"
+    },
+    "boots": {
+      "structure": "Heavy-duty industrial space boots, high-top ankle support",
+      "design": "Layered armor plating (dark grey and light grey segments), thick tread soles, metallic latching mechanisms across the bridge"
+    }
+  },
+  "materials_and_texturing": {
+    "primary_fabric": {
+      "base_color_hex": "#D1D3D4",
+      "roughness": 0.85,
+      "bump_normal": "High-frequency woven canvas/kevlar micro-texture, overlaid with medium-frequency sculpted folds, creases, and subtle dirt/grime masking in occluded areas"
+    },
+    "rigid_armor_dark": {
+      "base_color_hex": "#2B2D2F",
+      "roughness": 0.5,
+      "metallic": 0.7,
+      "bump_normal": "Scuffed metal, edge wear exposing lighter metallic undertones, subtle panel gap bevels"
+    },
+    "helmet_visor": {
+      "base_color_hex": "#050505",
+      "roughness": 0.05,
+      "metallic": 0.0,
+      "clearcoat": 1.0,
+      "ior": 1.55
+    },
+    "straps_and_webbing": {
+      "base_color_hex": "#1A1A1C",
+      "roughness": 0.9,
+      "bump_normal": "Ribbed nylon webbing texture"
+    },
+    "emissive_lights": {
+      "cyan_displays": {
+        "color_hex": "#00FFFF",
+        "emission_strength": 5.0,
+        "texture": "Pixel grid or UI scanline overlay pattern"
+      },
+      "orange_indicators": {
+        "color_hex": "#FF8C00",
+        "emission_strength": 8.0
+      }
+    }
+  }
+}

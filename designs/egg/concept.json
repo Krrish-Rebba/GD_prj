@@ -1,0 +1,55 @@
+{
+  "entity_name": "Organic_Biomorphic_Cocoon_Mass",
+  "overall_proportions": {
+    "estimated_height_meters": 1.8,
+    "base_diameter_meters": 1.2,
+    "form_factor": "Asymmetrical biomorphic spire / hollow lattice cocoon",
+    "symmetry": "Asymmetrical"
+  },
+  "structure_and_geometry": {
+    "primary_lattice": {
+      "pattern_type": "3D Voronoi / organic cellular web network",
+      "strut_thickness": "Variable, 0.02m to 0.08m thick interconnecting organic tendrils",
+      "cavity_distribution": "Densely porous with hollow interconnected interior chambers",
+      "apex_feature": "Curving hooked top overhang with forward and lateral crests"
+    },
+    "fluid_tendrils_and_drips": {
+      "dripping_strands": {
+        "count": "30+",
+        "type": "Thin, elongated viscous liquid filaments extending vertically downward",
+        "placement": "Hanging from perimeter overhangs, lower lattice nodes, and mid-section cavities"
+      },
+      "base_pool": {
+        "type": "Viscous puddle / puddle spread with organic blobbiness",
+        "radius": "Extends 0.15m beyond primary lattice perimeter",
+        "surface": "Uneven, bubbling sludge margin blending into ground surface"
+      }
+    }
+  },
+  "materials_and_texturing": {
+    "primary_sludge_membrane": {
+      "base_color_hex": "#12101A",
+      "secondary_color_hex": "#2B2238",
+      "subsurface_color_hex": "#3A1F4C",
+      "subsurface_weight": 0.3,
+      "roughness": 0.08,
+      "specular": 0.95,
+      "clearcoat": 1.0,
+      "clearcoat_roughness": 0.03,
+      "bump_normal": "High-frequency organic web micro-ripples and smooth viscous flow lines"
+    },
+    "interior_cavities": {
+      "base_color_hex": "#1C1126",
+      "roughness": 0.2,
+      "specular": 0.7,
+      "shadow_depth_bias": "Deep ambient occlusion in inner hollows"
+    },
+    "fluid_drips_and_pool": {
+      "base_color_hex": "#0D0B12",
+      "transmission": 0.45,
+      "roughness": 0.02,
+      "specular": 1.0,
+      "ior": 1.45
+    }
+  }
+}

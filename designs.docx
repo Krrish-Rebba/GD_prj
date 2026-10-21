@@ -1,0 +1,85 @@
+# Echoes of Asterion — Design Specs
+
+Living document. Everything below is locked unless marked TBD. Diagrams referenced here were generated in chat; regenerate on request if you want them re-rendered as image assets.
+
+---
+
+## 1. Shuttle — "Asterion" Deck Plan
+
+**Fixed cross-section (every room, no exceptions):**
+- Height: **6.1 m** (2.5× the adult alien's 2.44 m / 8 ft height, stacked)
+- Width: **9.5 m** (12 suited crew shoulder-to-shoulder, ~0.6 m each, with a ~0.2 m hand's-width gap between neighbors)
+- Length: **45 m minimum per room** (baseline = 5 logistics trucks nose-to-tail, ~8 m each + ~1 m coupling gaps), individual rooms extend beyond this floor as needed
+
+**Order, aft to bow** (matches milestone order 1→5):
+
+| # | Compartment | Length | Notes |
+|---|---|---|---|
+| 1 | Sample Laboratory + Warehouse | ~70 m (lab ~30 m + warehouse ~40 m, **partitioned**, not open-plan) | Aft-most, beside main thrusters. Warehouse originally stored the recovered asteroid fragment. |
+| 2 | Habitation Spine | ~50 m | Crew quarters. **Primary escape vessel docked here.** |
+| 3 | Engineering Truss | ~55 m | Open truss, needs extra clearance for machinery. |
+| 4 | Navigation Chamber | ~45 m | |
+| 5 | Command Center | ~50 m | Bow-most. **Secondary escape pod docked here.** |
+
+Total hull run: ~270 m aft-to-bow.
+
+### Milestones (two mandatory tasks each, unlocks next bulkhead)
+
+| No. | Milestone | Two mandatory tasks | Checkpoint result |
+|---|---|---|---|
+| 01 | Sample Laboratory | Recover the specimen log; purge the damaged incubator | Lab airlock secured |
+| 02 | Medical & Habitation Spine | Restart the medical relay; retrieve the captain's command card | Crew spine accessible |
+| 03 | Engineering Truss | Release the cargo clamp; prime auxiliary power | Engineering systems stable |
+| 04 | Navigation Approach | Calibrate the star tracker; download the escape vector | Command route unlocked |
+| 05 | Command Center | Restore main power; arm the escape pod | Final escape sequence begins |
+
+### Ending sequence (post-milestone-5, story-critical — not a milestone itself)
+
+All 5 milestones must be completed **in order** — power, navigation coordinates, and the research samples are each individually necessary; none alone is sufficient to escape.
+
+Once main power is restored (end of milestone 5), the player's original plan is to leave via the **primary escape vessel** at the Habitation Spine, since it holds more resources. But restored power means the corridors are lit — and the adult alien can now track the player properly for the first time. The player is caught and defeated once there (consumes one of the three recovery chances), and is forced into the **child handover** as the only way out. Having given up the child, the player has lost their only reliable distraction: light decoys and flares no longer reliably pull the parent away. The player must then flee, essentially undistracted and pursued, back to the Command Center to launch via the **secondary escape pod** — the true final escape route. This final stretch should read as a nearly toolless chase, in contrast to the deliberate stealth of the rest of the game.
+
+---
+
+## 2. Alien — Adult ("the father")
+
+**Scale:** ~2.44 m (8 ft) tall.
+
+**Build:** Bulky, heavily muscular torso and primary limbs. Four arms total:
+- **2 primary arms** — gorilla-proportioned: long (hands hang near knee height), thick, knuckle-supporting hands. Fully ball-jointed at shoulder/elbow/wrist for animation.
+- **2 secondary arms** — attached lower/mid-torso, visibly thinner and shorter, slightly asymmetric placement (malformed, not a matched pair). Functional (can grab/push/pull) but are the alien's **weak point / damage-exploitable region** — not decorative, not fully useless.
+
+**Legs:** Digitigrade, cheetah/deer-like — thick muscular thigh tapering into a thin lower leg with a **reversed hock joint** (the "second knee bends backward" silhouette), toe-pad ground contact rather than flat feet. Built for burst speed, not endurance walking. Note for animation: gorilla arms mean quadrupedal knuckle-sprinting is a viable burst-speed pose, distinct from its bipedal patrol gait.
+
+**Face:** Elongated, domed, oversized skull. Large dark almond-shaped eyes dominate the face. No nose bridge (small nostril slits only, no bone/cartilage protrusion). No external ear (smooth skull sides — small internal opening if needed for lore, not visible externally). In place of hair: thick, crooked, sturdy nerve-like spikes/tendrils protruding from the scalp — rigid, not soft or flowing.
+
+**Behavior reminder (from the core design):** Cannot reliably see the player in darkness; a lit flashlight, loud repair action, or open powered door gives it a lead. Once it identifies the player directly, contact is an elimination. Can release a ship-wide EMP (preceded by low-frequency pressure sound, flicker, static) that disables powered doors, HUD, comms, and electric decoys.
+
+---
+
+## 3. Alien — Child
+
+**Scale:** ~0.27 m (0.7–1 ft) tall.
+
+**Build:** Same species silhouette as the parent (big skull, big eyes) but small and non-threatening. Unlike the parent, **all four arms are uniform** — same length, same thickness, no strong/weak distinction. No nerve-hair (smooth/hairless head) — this, plus its much smaller scale, is the primary at-a-glance distinguishing feature from the parent in low light.
+
+**Legs:** Smaller versions of the parent's digitigrade leg structure, but behaviorally adapted for **clinging rather than standing or walking** — built to grip vents, pipes, and ledges naturally; a crouched, gripping stance rather than an upright gait.
+
+**Eyes:** Softly glowing (subtle, not bright) — useful as a readable tell in dark corridors without making the child feel like a light source itself.
+
+**Color:** Distinct hue from the parent (parent reads gray/neutral with coral weak-point accents; child should read in a clearly different, cooler or warmer family — teal was used as the placeholder in concept sketches). Final palette TBD once a full mood board is set.
+
+**Behavior reminder (from the core design):** Present throughout the game — favors anticipation over repetition (distant movement, reflections, vent sounds, missing evidence). Can steal a non-critical item and force a small detour. Its accidental radiation burst numbs the player for ~45 seconds (no interact/thrust, can still look around). Cannot eliminate the player. Story-critical at the ending: can be voluntarily handed over to the parent as a desperate, emotionally costly distraction — after which no light-based distraction works on the parent again.
+
+---
+
+## 4. Open items / TBD
+
+- Child's final color palette (placeholder: teal)
+- Player suit design (not yet started)
+- HUD design (three recovery indicators, per core design doc — not yet visualized)
+- Actual 3D body construction: modeling approach (Blender vs. in-Unity ProBuilder), topology budget for low-poly/low-end-laptop target, rig export pipeline into Unity 6.5 Animator
+
+---
+
+*Generated in collaboration with Claude. Push to repo root or a `designs/` folder as preferred.*

@@ -1,0 +1,252 @@
+{
+  "Scene": {
+    "Title": "Asterion Spacecraft Unified Model",
+    "Description": "A detailed 3D model of the Asterion spacecraft, integrating the biomorphic exterior reference images and the detailed internal deck plan blueprint. The model respects the ~270m total length and the fixed 6.1m height x 9.5m width internal cross-section for a 12-alien crew. The engineering truss is structurally visible as an exposed open frame on the exterior, seamlessly matching the illustration and blueprint requirements.",
+    "MaterialSystems": [
+      {
+        "MaterialType": "MaterialGroup",
+        "Name": "Biomorphic_Hull_Plating",
+        "BaseColor": "Metallic light grey with iridescent blue undertones",
+        "Texture": "Fluidic alien scale patterns and smooth, curving armor segments",
+        "Roughness": 0.3,
+        "Metallic": 0.8
+      },
+      {
+        "MaterialType": "MaterialGroup",
+        "Name": "Ion_Glow_Emissive",
+        "EmissiveColor": "Vibrant blue (Cyan/Sky Blue)",
+        "Intensity": 5.0,
+        "SubMaterials": [
+          {
+            "Name": "Glow_Lines",
+            "Description": "Internal veins and panel edge glow."
+          },
+          {
+            "Name": "Thruster_Rings",
+            "Description": "High-intensity concentric rings for the main rear engines.",
+            "Intensity": 20.0
+          }
+        ]
+      }
+    ],
+    "Geometry_Hierarchy": {
+      "RootAsset": {
+        "AssetType": "Spacecraft",
+        "Name": "Spacecraft_Asterion_Complete",
+        "OverallDimensions": {
+          "TotalLengthMeters": 270,
+          "FixedInternalHeightMeters": 6.1,
+          "FixedInternalWidthMeters": 9.5
+        },
+        "ExteriorSubAssets": {
+          "EscapePods": [
+            {
+              "AssetType": "Vehicle",
+              "Name": "Primary_Escape_Pod_Dorsal",
+              "Position": "Docked on dorsal surface above the Habitation Spine and Engineering Truss.",
+              "Description": "The smaller ship seen on top of the exterior reference images, labeled 'Main - Multi-Crew & Resource Bay' in the blueprint. Streamlined biomorphic design matching the main hull, with internal glow elements.",
+              "MaterialMapping": [
+                {
+                  "MeshPart": "Hull_Panels",
+                  "MaterialInstance": "Biomorphic_Hull_Plating"
+                },
+                {
+                  "MeshPart": "Glow_Elements",
+                  "MaterialInstance": "Ion_Glow_Emissive_Glow_Lines"
+                }
+              ]
+            },
+            {
+              " AssetType": "Vehicle",
+              "Name": "Secondary_Escape_Pod_Ventral",
+              "Position": "Docked on ventral surface forward, near the Command Center.",
+              "Description": "A small pod matching the blueprint label and position, distinct and less integrated into the biomorphic lines of the main hull than the primary pod.",
+              "MaterialMapping": [
+                {
+                  "MeshPart": "Pod_Hull",
+                  "MaterialInstance": "Biomorphic_Hull_Plating_LessCurved"
+                },
+                {
+                  "MeshPart": "Glow_Elements",
+                  "MaterialInstance": "Ion_Glow_Emissive_Glow_Lines"
+                }
+              ]
+            }
+          ]
+        },
+        "Main_Ship_Geometry": {
+          "Exterior_Hull": {
+            "Description": "The biomorphic alien hull shell, with cutaway viewing panels (or a hideable section system) to show internal spaces and detailed modeling of the open engineering truss.",
+            "Sections": [
+              {
+                "Name": "Hull_Aft_Lab_Warehouse",
+                "Description": "Aft hull segments matching the rear curving panels. Inside, holds the Sample Laboratory and Warehouse."
+              },
+              {
+                "Name": "Hull_Mid_Habitation",
+                "Description": "Mid-ship hull segments with upper dorsal docking ports. Inside, holds the Habitation Spine."
+              },
+              {
+                "Name": "Hull_Mid_Engineering_Exposed_Truss",
+                "Description": "A central section where the biomorphic hull is open, revealing the intricate structural frame and machinery of the Engineering Truss, visible as an open frameword exteriorly.",
+                "MaterialMapping": [
+                  {
+                    "MeshPart": "Exposed_Truss_Machinery",
+                    "Description": "Complex machinery inside the truss frame, matching engineering reactor details."
+                  }
+                ]
+              },
+              {
+                "Name": "Hull_Forward_Navigation_Command",
+                "Description": "Forward hull segments and nose cone with front viewports. Inside, holds the Navigation Chamber and Command Center."
+              }
+            ],
+            "MaterialMapping": [
+              {
+                "MeshPart": "Hull_Panels_Complete",
+                "MaterialInstance": "Biomorphic_Hull_Plating"
+              },
+              {
+                "MeshPart": "Glow_Veins_Complete",
+                "MaterialInstance": "Ion_Glow_Emissive_Glow_Lines"
+              },
+              {
+                "MeshPart": "Nose_Segment_Vents",
+                "MaterialInstance": "Ion_Glow_Emissive_Glow_Lines"
+              }
+            ]
+          },
+          "Internal_Deck_Plan": {
+            "Description": "Detailed internal geometry mapping directly to the blueprint. A central corridor runs the length.",
+            "Level_0_MainDeck": {
+              "Aft_Thrusters_Group": {
+                "Description": "A group of three main engines, matching the three large concentric rings in the reference images and blueprint.",
+                "Geometry": {
+                  "Engines": [
+                    {
+                      "MeshPart": "Engine_Core_Group",
+                      "Geometry": "Three-ring concentric design (Outer Ring, Middle Ring, Inner Core)",
+                      "MaterialMapping": [
+                        {
+                          "MeshPart": "Concentric_Rings_Glow",
+                          "MaterialInstance": "Ion_Glow_Emissive_Thruster_Rings"
+                        }
+                      ]
+                    }
+                  ]
+                }
+                
+              },
+              "Aft_Lab_Warehouse_Group": {
+                "Geometry": {
+                  "Sample_Laboratory": {
+                    "LengthMeters": 30,
+                    "InternalAssets": [
+                      "Microscope_Stations",
+                      "Gas_Tanks_Cluster"
+                    ]
+                  },
+                  "Warehouse": {
+                    "LengthMeters": 40,
+                    "InternalAssets": [
+                      "Storage_Shelves_Rows",
+                      "Heavy_Duty_Stage_Platform",
+                      "Central_Asteroid_Container_Bay",
+                      "Warehouse_Cargo_Doors"
+                    ]
+                  }
+                },
+                "MaterialMapping": [
+                  {
+                    "MeshPart": "Asteroid_Container_Bay_AftLabWarehouseAsteroid_Mesh",
+                    "BaseColor": "Rough, dark asteroid rock with blue mineral veins",
+                    "Texture": "High-fidelity rock texture",
+                    "Roughness": 0.7,
+                    "Glow_Veins": {
+                      "MaterialInstance": "Ion_Glow_Emissive_Glow_Lines",
+                      "Intensity": 1.0
+                    }
+                  }
+                ]
+              },
+              "Mid_Habitation_Spine_Group": {
+                "LengthMeters": 50,
+                "InternalAssets": [
+                  "Multi_Bunk_Bed_Units_Group",
+                  "Habitation_Furniture_Tables_Benches_Group",
+                  "MidHabitation_Width_Cross_Section_Indicator_Area"
+                ]
+              },
+              "Mid_Engineering_Truss_Group": {
+                "LengthMeters": 55,
+                "Description": "The internal structure of the exposed engineering section, with detailed machinery, coolant lines, and power units, deliberately made exteriorly visible as an open framework.",
+                "InternalAssets": [
+                  "Engineering_Reactor_Core_Group",
+                  "Truss_Structural_Nodes_Group",
+                  "Power_Distribution_Units",
+                  "Coolant_Lines_Web"
+                ]
+              },
+              "Forward_Navigation_Chamber_Group": {
+                "LengthMeters": 45,
+                "InternalAssets": [
+                  "Navigation_Consoles_Rows",
+                  "Communication_Stations",
+                  "Central_Holographic_Display_Table",
+                  "Large_Side_Viewscreen_Group",
+                  "ForwardNav_Width_Cross_Section_Indicator_Area"
+                ]
+              },
+              "Bow_Command_Center_Group": {
+                "LengthMeters": 50,
+                "InternalAssets": [
+                  "Command_Chairs_Group",
+                  "Piloting_Stations_Group",
+                  "Main_Tactical_Display_Screen_Mesh",
+                  "BowCommandCenterPilotingPiloting_Stations_Vents_Glow"
+                ]
+              }
+            }
+          }
+        },
+        "SubAssets": [
+          {
+            "AssetType": "PropulsionUnit",
+            "Name": "PropulsionAft_Thrusters_Mesh",
+            "Description": "Three concentric ring main engine mesh group."
+          },
+          {
+            "AssetType": "StorageContainer",
+            "Name": "AftWarehouse_CentralBay_Asteroid_Mesh",
+            "Description": "A large, asymmetrical asteroid fragment."
+          },
+          {
+            "AssetType": "InternalEquipment",
+            "Name": "Habitation_Bunk_Beds_Mesh",
+            "Description": "Alien-proportioned sleeping pods."
+          },
+          {
+            "AssetType": "InternalEquipment",
+            "Name": "Engineering_Machinery_Mesh",
+            "Description": "Complex engineering reactor and support components."
+          },
+          {
+            "AssetType": "InternalEquipment",
+            "Name": "Command_Tactical_Screen_Mesh",
+            "Description": "Main data display in the Command Center."
+          },
+          {
+            "AssetType": "ExternalVehicle",
+            "Name": "Primary_Escape_Pod_Dorsal_Mesh",
+            "Description": "Small biomorphic vehicle."
+          },
+          {
+            "AssetType": "ExternalVehicle",
+            "Name": "Secondary_Escape_Pod_Ventral_Mesh",
+            "Description": "Small, functional pod."
+          }
+        ]
+      }
+    }
+  }
+}
